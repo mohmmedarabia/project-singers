@@ -1,0 +1,229 @@
+﻿/* Google Fonts for a sophisticated, calm look */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap');
+
+/* Define a new, dark, calming color palette */
+:root {
+    --primary-dark: #1f2937; /* Very dark blue-gray for main backgrounds, headers */
+    --primary-medium: #374a62; /* Slightly lighter dark blue-gray for secondary elements */
+    --primary-light: #5f7a9a; /* Muted blue-gray for accents and borders */
+    --background-dark: #0d1217; /* Deep, almost black background for the body */
+    --text-light: #e0e0e0; /* Light gray for main text */
+    --text-accent: #a0b3bb; /* Muted teal/grey for subtle highlights */
+    --link-color: #a0b3bb; /* Accent color for links */
+    --link-hover: #c4d7e0; /* Lighter on hover */
+    --border-subtle: #374a62; /* Darker border for separation */
+    --highlight-red: #e74c3c; /* A touch of red for alerts or errors (if needed) */
+}
+
+/* General Reset and Body Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--background-dark); /* New project-wide dark background */
+    font-family: 'Open Sans', sans-serif; /* Clean sans-serif for body text */
+    line-height: 1.6;
+    color: var(--text-light); /* Light text on dark background */
+    direction: ltr; /* Ensure English text direction */
+    text-align: left;
+}
+
+/* Styles for elements within the mainPage1.aspx content (original structure) */
+
+/* Main Content Wrapper (from Site2.Master) */
+.master-container {
+    background-color: var(--primary-dark); /* Darker container background */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4); /* Stronger shadow for contrast */
+}
+
+/* Page Title (h1) */
+h1 {
+    font-family: 'Playfair Display', serif; /* Elegant serif for titles */
+    font-size: 2.8em;
+    color: var(--text-accent); /* Highlighted color for the main title */
+    text-align: center;
+    margin: 40px 0 30px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+/* Navigation List (topList) */
+ul#topList {
+    list-style-type: none;
+    padding: 0;
+    margin: 0 auto 50px auto;
+    text-align: center;
+    border-bottom: 1px solid var(--border-subtle);
+    padding-bottom: 20px;
+    font-size: 1.1em;
+}
+
+    ul#topList li {
+        display: inline-block;
+        margin: 0 18px;
+    }
+
+        ul#topList li a {
+            color: var(--link-color);
+            text-decoration: none;
+            font-weight: 600;
+            padding: 5px 0;
+            transition: color 0.3s ease, border-bottom 0.3s ease;
+        }
+
+            ul#topList li a:hover {
+                color: var(--link-hover);
+                border-bottom: 2px solid var(--link-hover);
+            }
+
+/* Individual Singer Sections - Styling the H2 headings and their adjacent DIVs */
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2em;
+    color: var(--text-accent); /* Accent color for singer names */
+    margin-top: 50px;
+    margin-bottom: 15px;
+    padding: 15px 20px;
+    background-color: var(--primary-medium); /* Darker background for h2 */
+    border-left: 5px solid var(--primary-light); /* Accent border */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    display: flex; /* For aligning text and back-to-top button */
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px 8px 0 0; /* Rounded top corners */
+}
+
+    /* Styles for the div containing the description and "Learn more" link */
+    h2 + div { /* Selects the div immediately following an h2 */
+        background-color: var(--primary-medium); /* Darker background for content */
+        padding: 20px;
+        border: 1px solid var(--border-subtle);
+        border-top: none; /* No top border, visually connects to h2 */
+        border-radius: 0 0 8px 8px; /* Round bottom corners */
+        margin-bottom: 40px;
+        color: var(--text-light); /* Light text color */
+        position: relative; /* For background image positioning */
+        min-height: 180px; /* Ensure enough space for image */
+        padding-left: 200px; /* Make space for the image */
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between; /* Push link to bottom */
+    }
+
+    /* Singer Images using background-image */
+    /* Adjust these paths if your 'images' folder is not directly under the project root */
+    h2#wadihalsafi + div {
+        background: url('~/images/wadih_alsafi.jpg') no-repeat left 20px center / 150px auto, var(--primary-medium);
+        background-blend-mode: multiply;
+    }
+
+    h2#fairuz + div {
+        background: url('~/images/fairuz.jpg') no-repeat left 20px center / 150px auto, var(--primary-medium);
+        background-blend-mode: multiply;
+    }
+
+    h2#abdalhaleemhafez + div {
+        background: url('~/images/abdalhaleem_hafez.jpg') no-repeat left 20px center / 150px auto, var(--primary-medium);
+        background-blend-mode: multiply;
+    }
+
+    h2#sabahfakhri + div {
+        background: url('~/images/sabah_fakhri.jpg') no-repeat left 20px center / 150px auto, var(--primary-medium);
+        background-blend-mode: multiply;
+    }
+
+    h2#oumkalthoum + div {
+        background: url('~/images/oum_kalthoum.jpg') no-repeat left 20px center / 150px auto, var(--primary-medium);
+        background-blend-mode: multiply;
+    }
+
+    h2#melhembarakat + div {
+        background: url('~/images/melhem_barakat.jpg') no-repeat left 20px center / 150px auto, var(--primary-medium);
+        background-blend-mode: multiply;
+    }
+
+    h2#georgewassouf + div {
+        background: url('~/images/george_wassouf.jpg') no-repeat left 20px center / 150px auto, var(--primary-medium);
+        background-blend-mode: multiply;
+    }
+
+    /* Description text inside the div */
+    h2 + div p {
+        color: var(--text-light);
+        margin-bottom: 15px; /* Space before learn more link */
+    }
+
+/* "Learn more" link */
+.learn-more {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 18px;
+    background-color: var(--primary-light); /* Accent color for buttons */
+    color: var(--primary-dark); /* Dark text on light button */
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+    .learn-more:hover {
+        background-color: var(--link-hover);
+        transform: translateY(-2px);
+    }
+
+/* "Back to Top" arrow */
+.back-arrow {
+    font-size: 1.1em;
+    text-decoration: none;
+    color: var(--text-accent); /* Muted color for the arrow */
+    margin-left: 15px;
+    transition: color 0.3s ease;
+}
+
+    .back-arrow:hover {
+        color: var(--link-hover);
+    }
+
+/* Footer (from Site2.Master) */
+footer {
+    background-color: var(--primary-dark); /* Dark background */
+    color: var(--text-light); /* Light text */
+    border-top: 3px solid var(--primary-light); /* Accent border */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2em;
+        margin-top: 30px;
+    }
+
+    h2 {
+        font-size: 1.6em;
+    }
+
+    ul#topList li {
+        margin: 0 10px;
+        font-size: 1em;
+    }
+
+    h2 + div {
+        padding: 20px; /* Reset padding for image */
+        background-position: center top 20px; /* Move image to top center for smaller screens */
+        padding-top: 160px; /* Make space for top image */
+        text-align: center;
+        flex-direction: column;
+    }
+
+        h2 + div p {
+            margin-left: 0;
+            text-align: left; /* Keep text left-aligned in description */
+        }
+
+    .learn-more {
+        margin-left: 0;
+    }
+}
